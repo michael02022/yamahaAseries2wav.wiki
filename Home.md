@@ -76,7 +76,7 @@ Contains the individual samples, according to Yamaha A5000 editor, similar to `<
 * Level
 * Output
 
-These can be mono or stereo, the stereos samples are indicated as "L" and "R" at the end of the name, but this isn't true for all samples, because some of them has this but actually are mono, because of that, the code make a comparison of sizes between both samples before combine them.
+These can be mono or stereo, the stereos samples are indicated as "L" and "R" at the end of the name, but this doens't mean that are the same size, because of that, the code make a comparison of sizes between both samples before combine them.
 
 Here the format specifications (by far)
 | Description | Type | Size (bytes) | Position |
