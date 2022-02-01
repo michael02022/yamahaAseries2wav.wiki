@@ -78,6 +78,8 @@ Contains the individual samples, according to Yamaha A5000 editor, similar to `<
 
 These can be mono or stereo, the stereos samples are indicated as "L" and "R" at the end of the name, but this doens't mean that are the same size, because of that, the code make a comparison of sizes between both samples before combine them.
 
+The *0000* file list the names of the samples with their **F** id, but this isn't necessary in this case.
+
 Here the format specifications (by far)
 | Description | Type | Size (bytes) | Position |
 | ----------- | ---- | ------------ | -------- |
